@@ -1,0 +1,559 @@
+@font-face {
+    font-family: 'Lato';
+    src: url('../Fonts/Lato-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Lato';
+    src: url('../Fonts/Lato-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Lato';
+    src: url('../Fonts/Lato-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Lato';
+    src: url('../Fonts/Lato-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+:root {
+    --primary-blue: #0A72B2;
+    --dark-blue: #085585;
+    /* For hover or darker text */
+    --light-bg: #eaf3fa;
+    --text-color: #555555;
+    --footer-bg: #00568e;
+    /* Footer bottom bar color */
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    color: var(--text-color);
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 900;
+    color: var(--primary-blue);
+}
+
+p {
+    font-weight: 400;
+}
+
+/* Header & Navbar */
+.navbar {
+    padding: 1rem 0;
+    background-color: #ffffff;
+}
+
+.navbar-brand img {
+    max-height: 60px;
+}
+
+.nav-link {
+    color: #333333;
+    font-weight: 400;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    padding: 0.5rem 1rem !important;
+}
+
+.nav-item.active .nav-link,
+.nav-link:hover {
+    color: #ffffff;
+    background-color: var(--primary-blue);
+}
+
+/* Button */
+.btn-primary-custom {
+    background-color: var(--primary-blue);
+    border: none;
+    color: #fff;
+    padding: 10px 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 0;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--dark-blue);
+    color: #fff;
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: url('../assets/main_homepage.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    width: 100%;
+}
+
+.hero-content h1 {
+    color: #ffffff;
+    font-size: 3.5rem;
+    font-weight: 900;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-bottom: 2rem;
+}
+
+/* Experts Section */
+.experts-section {
+    padding: 6rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.scope-bg {
+    position: absolute;
+    top: 50%;
+    left: -100px;
+    transform: translateY(-75%);
+    opacity: 0.3;
+    max-width: 500px;
+    z-index: -1;
+}
+
+.experts-section h2 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.experts-section p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Services Section */
+.services-section {
+    background-color: var(--light-bg);
+    padding: 5rem 0;
+    text-align: center;
+    border-top: 8px solid var(--primary-blue);
+    border-bottom: 8px solid var(--primary-blue);
+}
+
+.services-section h2 {
+    margin-bottom: 3rem;
+    font-size: 2.5rem;
+}
+
+.service-card {
+    background: #ffffff;
+    padding: 2rem;
+    height: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-card h4 {
+    font-size: 1.1rem;
+    font-weight: 900;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    color: var(--primary-blue);
+}
+
+.service-card ul {
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+    flex-grow: 1;
+}
+
+.service-card ul li {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.service-icon {
+    width: 60px;
+    height: auto;
+}
+
+.btn-learn-more {
+    align-self: flex-start;
+    background-color: var(--primary-blue);
+    color: #fff;
+    padding: 6px 16px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 0;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.btn-learn-more:hover {
+    background-color: var(--dark-blue);
+    color: #fff;
+}
+
+/* Safety Section */
+.safety-section {
+    padding: 6rem 0;
+}
+
+.safety-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.safety-section p {
+    margin-bottom: 1.5rem;
+}
+
+.safety-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.logos-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.logos-container img {
+    max-height: 60px;
+    object-fit: contain;
+}
+
+/* Call Before You Dig Section */
+.call-section {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.call-left {
+    flex: 1 1 50%;
+    background-image: url("../assets/call before you dig - soil img.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    position: relative;
+}
+
+.call-left::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.call-left h2 {
+    color: #ffffff;
+    font-size: 3.5rem;
+    font-weight: 900;
+    position: relative;
+    z-index: 1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+    text-align: center;
+}
+
+.call-right {
+    flex: 1 1 50%;
+    background-color: var(--light-bg);
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.call-right h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.call-right p {
+    margin-bottom: 1.5rem;
+}
+
+.call-number {
+    font-weight: 900;
+    color: var(--primary-blue);
+    font-size: 1.1rem;
+}
+
+/* Footer Section */
+.footer-links-section {
+    padding: 4rem 0;
+}
+
+h5.footer-heading {
+    font-size: 1rem;
+    font-weight: 900;
+    color: var(--primary-blue);
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-links ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.footer-links ul li a:hover {
+    color: var(--primary-blue);
+}
+
+.social-icons a {
+    color: #333;
+    font-size: 1.2rem;
+    margin-right: 10px;
+}
+
+.footer-bottom {
+    background-color: var(--footer-bg);
+    color: #ffffff;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+}
+
+.footer-bottom .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-bottom a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+
+    .call-left,
+    .call-right {
+        flex: 1 1 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* Contact Page Styles */
+.contact-hero {
+    background-image: url('../assets/about-img.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.contact-hero h1 {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+    font-size: 4rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    margin: 0;
+    font-weight: 900;
+}
+
+.contact-info-section {
+    padding: 5rem 0;
+    overflow: hidden; /* Prevent scope target bg from forcing white space on mobile */
+}
+
+.contact-details h3 {
+    font-size: 1.5rem;
+    color: var(--primary-blue);
+    font-weight: 900;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.contact-details p {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.contact-map-container {
+    padding-left: 2rem;
+}
+
+@media (max-width: 991px) {
+    .contact-map-container {
+        padding-left: 0;
+        margin-top: 2rem;
+    }
+
+    .contact-hero h1 {
+        font-size: 3rem;
+    }
+}
+
+.team-section {
+    background-color: #f7f7f7;
+    padding: 5rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.team-title {
+    font-size: 2rem;
+    color: var(--primary-blue);
+    font-weight: 900;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.team-member {
+    margin-bottom: 1.5rem;
+}
+
+.team-member h5 {
+    color: var(--primary-blue);
+    font-size: 1rem;
+    font-weight: 900;
+    margin-bottom: 0.2rem;
+}
+
+.team-member span.role {
+    font-weight: 900;
+    color: #333;
+}
+
+.team-member p {
+    font-size: 0.9rem;
+    color: var(--text-color);
+    margin: 0;
+}
+
+/* Base Mobile Responsive Overrides */
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* About Page Styles */
+.about-hero {
+    background-image: url('../assets/about-img.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    /* Pushing content slightly upper */
+    padding-top: 15vh;
+    padding-bottom: 25vh;
+    display: flex;
+    justify-content: center;
+}
+
+.about-hero::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background: rgba(0,0,0,0.2);
+}
+
+.about-hero h1 {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+    font-size: 4rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    margin: 0;
+    font-weight: 900;
+}
+
+@media (max-width: 991px) {
+    .about-hero {
+        padding-top: 10vh;
+        padding-bottom: 20vh;
+    }
+    .about-hero h1 { font-size: 3rem; }
+}
+
+.about-content-section {
+    padding: 6rem 0;
+    overflow: hidden;
+}
+
+.about-scope-bg {
+    top: 40%;
+    opacity: 0.1;
+}
+
+.about-content-section p {
+    font-size: 1rem;
+    color: var(--text-color);
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
